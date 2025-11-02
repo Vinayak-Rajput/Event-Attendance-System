@@ -1,0 +1,30 @@
+# Compiled class files
+target/
+*.class
+
+# Log files
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files #
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+
+# Operation System files
+.DS_Store
+Thumbs.db
+
+# IDE configuration files
+.idea/
+*.iml
+.project
+.classpath
+.settings/
